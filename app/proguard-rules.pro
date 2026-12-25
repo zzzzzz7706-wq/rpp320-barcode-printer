@@ -1,0 +1,4 @@
+-optimizationpasses 5
+-allowaccessmodification
+-repackageclasses 'com.rpp320.barcode'
+-keep class com.rpp320.barcode.MainActivity { *; }
